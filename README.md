@@ -35,69 +35,41 @@ A full-stack web application to track job applications, built using **Node.js, E
 
 ## 📁 Project Structure
 
+```text
 job-application-tracker/
 │
 ├── client/
-│ ├── index.html
-│ └── app.js
+│   ├── index.html
+│   └── app.js
 │
 ├── server/
-│ ├── models/
-│ │ └── Application.js
-│ ├── routes/
-│ │ └── applications.js
-│ ├── server.js
-│ └── package.json
+│   ├── models/
+│   │   └── Application.js
+│   ├── routes/
+│   │   └── applications.js
+│   ├── server.js
+│   └── package.json
 │
 ├── .gitignore
 └── README.md
 
+⚙️ How to Run Locally
 
----
-
-## ⚙️ How to Run Locally
-
-### 1️⃣ Clone the repository
-```bash
+1. Clone the repository
 git clone https://github.com/ARYANSINGHR4T2/job-application-tracker.git
 cd job-application-tracker
-
-2️⃣ Install backend dependencies
+2. Install backend dependencies
 cd server
 npm install
-
-3️⃣ Create environment file
-
-Create a .env file inside server:
-
+3. Create environment file
 MONGO_URI=your_mongodb_atlas_connection_string
-
-4️⃣ Run backend server
+4. Run the backend server
 node server.js
-
-
-Server runs on:
-
+The server runs on:
 http://localhost:5000
-
-5️⃣ Open frontend
-
-Open this file in browser:
-
+5. Open the frontend
 client/index.html
 
 📄 License
 
 This project is created for learning and portfolio purposes.
-
-
----
-
-## ✅ FINAL STEP: PUSH README TO GITHUB
-
-Run these commands in project root:
-
-```bat
-git add README.md
-git commit -m "Improve README documentation"
-git push
